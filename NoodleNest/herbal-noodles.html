@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Herbal Noodles</title>
+    <link rel="icon" href="./sources/logo.jpeg">
+    <style>
+        *{
+        padding:0px;
+        margin:0px;
+        }
+        .nav li{
+            list-style-type:none;
+            display:inline-block;
+            
+        }
+        .nav{
+            word-spacing: 10px;
+        }
+        .nav a{
+            text-decoration: none;
+            color: burlywood;
+        }
+        .head{
+            font-family:cursive;
+            font-style: italic;
+            font-weight: bolder;
+            color: burlywood;
+            
+        }
+        .fix{
+  
+            display: flex;
+            justify-content: space-between;
+        }
+        a:hover{
+    
+            background-color: brown;
+            font-weight: bolder;
+        }
+        .bg{
+            background-image: url(./sources/BG.jpeg);
+            position:fixed;
+            width: 100%;
+            height: 100%;
+            background-size: cover;
+            background-position: center;
+            z-index: -1; 
+        }
+        .herbal-noodles h1{
+            text-align: center;
+           
+            padding: 30px;
+            font-family: monospace;
+            
+            white-space: nowrap;
+        }
+        mark{
+            background-color: burlywood;
+            padding: 10px;
+            border: 20%;
+        }
+        .para,footer p{
+            
+            background-color: antiquewhite;
+            color: darkolivegreen;
+           border: 2px double rgb(16, 1, 1);
+           width: 100%;
+           text-align: center;
+           font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+           padding: 10px;
+           margin:40px 0 0 0;
+           word-spacing: 10px;
+           line-height: 50px;
+           font-size: x-large;
+           font-weight:bolder ;
+        }
+        .images {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-evenly;
+            gap: 50px;
+        }
+        .images div {
+            width: 250px;
+            height: 250px;
+           margin:60px auto;
+           
+          
+        }
+        .images img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+             border-radius: 50%;
+             border: 5px solid rgb(233, 218, 218);
+        }
+        .images img:hover {
+            transform: scale(1.2);  
+        }
+        .images h3{
+            text-align: center;
+            color: darkorange;
+            font-family: cursive;
+            font-weight: bolder;
+        }
+       .images button{
+            padding: 10px;
+            margin:20px 50px;
+            color: darkred;
+            font-weight: bolder;
+            border-radius: 50%;
+       }
+       .images button:hover{
+        background-color:rgb(246, 229, 162);
+        font-weight: bolder;
+        border:10px solid rgb(218, 134, 9);
+       }
+    </style>
+</head>
+<body>
+    <div class="bg"></div>
+        <header>
+            <div class="fix">
+                    <div class="head">
+                            <h1>NOODLENEST</h1>
+                    </div>
+                    <div class="nav">
+                                <ul>
+                                    <li><a href="./index.html">HOME</a></li>
+                                    <li><a href="./about.html">ABOUT</a></li>
+                                    <li><a href="./contact.html">CONTACT</a></li>
+                                    <li><a href="./offer.html">OFFER</a></li>
+                                </ul>
+                    </div>
+                </div>
+                <div class="herbal-noodles">
+                    <h1><mark>Noodlenest celebrates wellness with pure herbal noodles</mark></h1>
+                </div>
+        </header>
+    
+        <main>
+            <div class="para">
+               <p>Healthy herbal noodles are crafted from natural, nutrient-rich ingredients that bring freshness and purity to every bite. Made with green herbs,wholesome grains and zero artificial additives, these noodles offer a light yet satisfying flavour.Each strand is infused with gentle herbal; notes that calnm the palate and nourish the body. The mld aroma, smooth texture and clean taste make it a perfect choice for health-conscious eaters. Packed with antioxidants,minerals and natural goodness these noodles deliver wellness,comfort and flavour in one bowl.</p>
+            </div>
+            <div class="images">
+                <div class="img1">
+                    <img src="./sources/carrot noodles.jpeg" alt="carrot noodles">
+
+                    <button>Add</button>
+                </div>
+                <div class="img2">
+                     <img src="./sources/creamy spinach noodles.jpeg" alt="creamy spinach noodles">
+
+                     <button>Add</button>
+                </div>
+                <div class="img3">
+                     <img src="./sources/herbal laksa noodles.jpeg" alt="herbal laksa noodles">
+
+                     <button>Add</button>
+                </div>
+                <div class="img4">
+                     <img src="./sources/kelp noodles.jpeg" alt="kelp noodles">
+
+                     <button>Add</button>
+                </div>
+                <div class="img5">
+                     <img src="./sources/millet noodles.jpeg" alt="millet noodles">
+
+                     <button>Add</button>
+                </div>
+                <div class="img6">
+                     <img src="./sources/mung bean noodles.jpeg" alt="mung bean noodles">
+
+                     <button>Add</button>
+                </div>
+                <div class="img7">
+                     <img src="./sources/ragi noodles.jpeg" alt="ragi noodles">
+
+                     <button>Add</button>
+                </div>
+                <div class="img8">
+                     <img src="./sources/rice vermiceilli.jpeg" alt="rice vermiceilli">
+
+                     <button>Add</button>
+                </div>
+                <div class="img9">
+                     <img src="./sources/tahini asian noodles.jpeg" alt="tahini asian noodles">
+
+                     <button>Add</button>
+                </div>
+                <div class="img10">
+                    <img src="./sources/whole wheat noodles.jpeg" alt="whole wheat noodles">
+
+                    <button>Add</button>
+                </div>
+            </div>
+        </main>
+        <footer>
+            <p>NoodleNest Herbal & Healthy Noodles are crafted with pure herbs and fresh, natural ingredients for a clean and nutritious meal. These light, wholesome noodles offer refreshing flavour with every bite, perfect for guilt-free, everyday eating.</p>
+        </footer>
+</body>
+</html>

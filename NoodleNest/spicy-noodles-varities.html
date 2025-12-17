@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spicy-Noodles-Varities</title>
+    <link rel="icon" href="./sources/logo.jpeg">
+</head>
+ <style>
+        *{
+        padding:0px;
+        margin:0px;
+        }
+        .nav li{
+            list-style-type:none;
+            display:inline-block;
+            
+        }
+        .nav{
+            word-spacing: 10px;
+        }
+        .nav a{
+            text-decoration: none;
+            color: burlywood;
+        }
+        .head{
+            font-family:cursive;
+            font-style: italic;
+            font-weight: bolder;
+            color: burlywood;
+            
+        }
+        .fix{
+  
+            display: flex;
+            justify-content: space-between;
+        }
+        .bg{
+            background-image: url(./sources/BG.jpeg);
+            position:fixed;
+            width: 100%;
+            height: 100%;
+            background-size: cover;
+            background-position: center;
+            z-index: -1; 
+        }
+        a:hover{
+            
+            background-color: brown;
+            font-weight: bolder;
+        }
+       
+        .sweet-noodles h1{
+            text-align: center;
+           
+            padding: 30px;
+            font-family: monospace;
+            
+            white-space: nowrap;
+        }
+        
+        mark{
+            background-color: burlywood;
+            padding: 10px;
+            border: 20%;
+        }
+        .para,footer p{
+            
+            background-color: antiquewhite;
+            color: darkolivegreen;
+           border: 2px double rgb(16, 1, 1);
+           width: 100%;
+           text-align: center;
+           font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+           padding: 10px;
+           margin:40px 0 0 0;
+           word-spacing: 10px;
+           line-height: 50px;
+           font-size: x-large;
+           font-weight:bolder ;
+        }
+       .images {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-evenly;
+            gap: 100px;
+        }
+        .images div {
+            width: 250px;
+            height: 250px;
+           margin:60px auto;
+           
+          
+        }
+        .images img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+             border-radius: 50%;
+             border: 5px solid rgb(233, 218, 218);
+        }
+        .images img:hover {
+            transform: scale(1.2);  
+        }
+        .images h3{
+            text-align: center;
+            color: darkorange;
+            font-family: cursive;
+            font-weight: bolder;
+        }
+       .images button{
+            padding: 10px;
+            margin:20px 50px;
+            color: darkred;
+            font-weight: bolder;
+            border-radius: 50%;
+       }
+       .images button:hover{
+        background-color:rgb(246, 229, 162);
+        font-weight: bolder;
+        border:10px solid rgb(218, 134, 9);
+       }
+       
+    </style>
+<body>
+    <div class="bg"></div>
+        <header>
+            <div class="fix">
+                    <div class="head">
+                            <h1>NOODLENEST</h1>
+                    </div>
+                    <div class="nav">
+                                <ul>
+                                    <li><a href="./index.html">HOME</a></li>
+                                    <li><a href="./about.html">ABOUT</a></li>
+                                    <li><a href="./contact.html">CONTACT</a></li>
+                                    <li><a href="./offer.html">OFFER</a></li>
+                                </ul>
+                    </div>
+                </div>
+                <div class="sweet-noodles">
+                    <h1><mark>Let the spice guide your senses at Noodlenest</mark></h1>
+                </div>
+        </header>
+    
+        <main>
+            <div class="para">
+                <p>NoodleNest Spicy Noodles are a fiery celebration of bold flavours. These noodles wre stir-tossed in a special hot chilli blend,infused with roasted spices and a hint of tang that lifts the entire dish.Each strand absorbs the deep red spice mix,creating a smooth yet intense flavour that wakes up your taste buds instantly. The heat is balanced with rich aromatics,giving you a warm,energizing and addictive excitement in every nmouthful and delivers the true spirit of noodlenest's signature heat.</p>
+            </div>
+            <div class="images">
+                <div class="img1">
+                    <img src="./sources/chinese scallion.jpg" alt="chinese scallion">
+                    <h3>CHINESE  SCALLION</h3>
+                    <button>Add</button>
+                </div>
+                <div class="img2">
+                    <img src="./sources/chow mein.jpg"alt="chow mein">
+                    <h3>CHOW  MEIN</h3>
+                    <button>Add</button>
+                </div>
+                <div class="img3">
+                    <img src="./sources/garlic.jpg" alt="garlic">
+                    <h3>GARLIC SPICY NOODLES</h3>
+                    <button>Add</button>
+                </div>
+                <div class="img4">
+                    <img src="./sources/hibachi.jpg" alt="hibachi">
+                    <h3>HIBACHI  NOODLES</h3>
+                    <button>Add</button>
+                </div>
+                <div class="img5">
+                    <img src="./sources/japchae.jpg" alt="japchae">
+                    <h3>JAPCHAE</h3>
+                    <button>Add</button>
+                </div>
+                <div class="img6">
+                    <img src="./sources/lo mein.jpg" alt="lo mein">
+                    <h3>LO  mein</h3>
+                    <button>Add</button>
+
+                </div>
+                <div class="img7">
+                    <img src="./sources/maggie.jpg" alt="maggie">
+                    <h3>MAGGIE</h3>
+                    <button>Add</button>
+                </div>
+                <div class="img8">
+                    <img src="./sources/ramen.jpg" alt="ramen">
+                    <h3>RAMEN  NOODLES</h3>
+                    <button>Add</button>
+                </div>
+                <div class="img9">
+                    <img src="./sources/singapore.jpg" alt="singapore">
+                    <h3>SINGAPORE  NOODLES</h3>
+                    <button>Add</button>
+                </div>
+                <div class="img10">
+                    <img src="./sources/soba japan.jpg" alt="soba japan">
+                    <h3>SOBA  JAPAN</h3>
+                    <button>Add</button>
+                </div>
+                <div class="img11">
+                    <img src="./sources/udon.jpg" alt="udon">
+                    <h3>UDON  NOODLES</h3>
+                    <button>Add</button>
+                </div>
+                <div class="img12">
+                    <img src="./sources/yippee.jpg" alt="yippee">
+                    <h3>YIPPEE</h3>
+                    <button>Add</button>
+                </div>
+            </div>
+        </main>
+        <footer>
+            <p>“At NoodleNest, our spicy noodles are made for true flavour lovers — rich, hot, and irresistibly bold. Every bowl delivers a perfect balance of heat and taste, crafted with premium spices.”</p>
+        </footer>
+</body>
+</html>

@@ -1,0 +1,165 @@
+*{
+    padding:0px;
+    margin:0px;
+}
+li{
+	list-style-type:none;
+	display:inline-block;
+    
+}
+.nav{
+    word-spacing: 10px;
+}
+a{
+    text-decoration: none;
+    color: burlywood;
+}
+header{
+  
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+
+.head{
+    font-family:cursive;
+    font-style: italic;
+    font-weight: bolder;
+    color: burlywood;
+    
+}
+
+
+.plus{
+    height: 40px;
+    width: 40px;
+	border-radius:50%;
+    margin: 10px;
+}
+.plus:hover{
+    	border-radius:50%;
+	    background-color:red;
+}
+.center{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+   
+}
+img{
+    width:200px;
+    height:200px;
+    border-radius: 50%;
+    padding: 20px;
+}
+.sec1{
+    margin: 30px;
+    background-color: antiquewhite;
+    text-align: center;
+    border-radius: 30%;
+    color: rgb(76, 2, 80);
+    font-size: small;
+    font-weight: bolder;
+}
+.sec2{
+    margin: 30px;
+    background-color: antiquewhite;
+    text-align: center;
+     border-radius: 30%;
+     color: rgb(76, 2, 80);
+    font-size: small;
+    font-weight: bolder;
+}
+.sec3{
+    margin: 30px;
+    background-color: antiquewhite;
+    text-align: center;
+    border-radius: 30%;
+    color: rgb(76, 2, 80);
+    font-size: small;
+    font-weight: bolder;
+}
+.type{
+   
+    text-align: center;
+    padding: 30px;
+    font-family: monospace;
+    color:rgb(173, 252, 247);
+    white-space: nowrap;
+    
+}
+.sec1:hover{
+    background-color: darkgoldenrod;
+    color:bisque
+}
+.sec2:hover{
+    background-color: darkgoldenrod;
+    color:bisque
+}
+.sec3:hover{
+    background-color: darkgoldenrod;
+    color:bisque
+}
+mark{
+    background-color: burlywood;
+    padding: 10px;
+    border: 20%;
+}
+.bg{
+    background-image: url(./sources/BG.jpeg);
+    position:fixed;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    z-index: -1; 
+}
+.description{
+    color: rgb(12, 122, 126);
+    text-align: justify;
+    display: flex;
+    justify-content: space-evenly;
+    gap: 30px;
+    background-color: antiquewhite;
+    color: darkolivegreen;
+    border: 2px double rgb(16, 1, 1);
+    width: 100%;
+    text-align: justify;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 10px;
+    margin:40px 0 0 0;
+    word-spacing: 10px;
+    line-height: 30px;
+    font-size: large;
+     font-weight:bolder ;
+        
+   
+}
+.description h2{
+    color:chocolate;
+    text-align: center;
+    text-decoration: underline;
+}
+
+.sweet:hover{
+    background-color: bisque;
+    border: 5px solid  rgb(79, 15, 15);
+    padding: 10px;
+}
+.spicy:hover{
+    background-color: bisque;
+    border: 5px solid  rgb(79, 15, 15);
+    padding: 10px;
+}
+.healthy:hover{
+    background-color: bisque;
+    border: 5px solid  rgb(79, 15, 15);
+    padding: 10px;
+}
+a:hover{
+    
+    background-color: brown;
+    font-weight: bolder;
+}

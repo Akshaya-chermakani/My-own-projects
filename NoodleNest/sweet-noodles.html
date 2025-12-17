@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet-Noodles</title>
+    <link rel="icon" href="./sources/logo.jpeg">
+    <style>
+        *{
+        padding:0px;
+        margin:0px;
+        }
+        .nav li{
+            list-style-type:none;
+            display:inline-block;
+            
+        }
+        .nav{
+            word-spacing: 10px;
+        }
+        .nav a{
+            text-decoration: none;
+            color: burlywood;
+        }
+        .head{
+            font-family:cursive;
+            font-style: italic;
+            font-weight: bolder;
+            color: burlywood;
+            
+        }
+        a:hover{
+    
+            background-color: brown;
+            font-weight: bolder;
+        }
+        .fix{
+  
+            display: flex;
+            justify-content: space-between;
+        }
+        .bg{
+            background-image: url(./sources/BG.jpeg);
+            position:fixed;
+            width: 100%;
+            height: 100%;
+            background-size: cover;
+            background-position: center;
+            z-index: -1;
+        }
+       .sweet-noodles h1{
+            text-align: center;
+           
+            padding: 30px;
+            font-family: monospace;
+           
+            white-space: nowrap;
+        }
+        mark{
+            background-color: burlywood;
+            padding: 10px;
+            border: 20%;
+        }
+        .sweet-noodles p{
+            background-color: antiquewhite;
+            color: darkolivegreen;
+           border: 2px double rgb(16, 1, 1);
+           width: 100%;
+           text-align: center;
+           font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+           padding: 10px;
+           margin: 20px auto;
+           word-spacing: 10px;
+           line-height: 50px;
+           font-size: x-large;
+           font-weight:bolder ;
+        }
+        
+        .sweet-types{
+            font-size: 2rem;
+           text-align: justify;
+           margin-left: 200px;
+           color:rgb(241, 239, 232);
+        }
+        .sweet-types a{
+            color:lightcoral;
+        }
+        
+        footer{
+           height: 100px;
+            margin: 20px 0 0 0;
+            text-align: justify;
+             background-color: cornsilk;
+            color:darkslategray;
+             word-spacing: 10px;
+           line-height: 30px;
+           font-size: x-large;
+           font-weight:bolder ;
+           padding: 10px;
+        }
+        footer li{
+            list-style-type: none;
+        }
+        .images img{
+            height: 250px;
+            width: 250px;
+            border-radius: 50%;
+            margin-top: 20px;
+        }
+        .images{
+            display: flex;
+            justify-content: space-evenly;
+            gap: 50px;
+           
+           
+        }
+        .images h3{
+            color: yellow;
+            font-weight: bolder;
+           
+            font-size: large;
+            
+        }
+    </style>
+</head>
+<body>
+    <div class="bg"></div>
+        <header>
+            <div class="fix">
+                <div class="head">
+                        <h1>NOODLENEST</h1>
+                </div>
+                <div class="nav">
+                            <ul>
+                                <li><a href="./index.html">HOME</a></li>
+                                <li><a href="./about.html">ABOUT</a></li>
+                                <li><a href="./contact.html">CONTACT</a></li>
+                                <li><a href="./offer.html">OFFER</a></li>
+                            </ul>
+                </div>
+            </div>
+        </header>
+        <main>
+
+            
+                <div class="sweet-noodles">
+                    <h1><mark>Noodles infused with a delightful sweet flavour</mark></h1>
+                    <p>Sweet Noodles bring a comforting blend of soft,warm noodles infused with a gentle sweetness. The light caramel-like coating wraps each noodles,giving it a smooth and pkeasant flavour. With hints of natural sugar and a mild aroma, these noodles offer a desert-style experience that is both simplke and satisfy. Ideal for those who love subtle, sweet flavours without being too heavy</p>
+                 
+                </div> 
+            
+               <div class="sweet-types">
+                    <ul>
+                        <li>Sweet Noodles</li></a>
+                        <li>Dessert Noodles</li></a>
+                        <li>Sugary Noodles</li></a>
+                        <li>Caramel Noodles</li></a>
+                        <li>Honey Noodles</li></a>
+                        <li>Sweet Glazed Noodles</li></a>
+                    </ul>
+               </div>
+               <div class="images">
+                    <div class="img1">
+                        <img src="./sources/sweet vermicelli.png" alt="sweet vermicelli">
+                    </div>
+                    <div class="img2">
+                        <h3>THAI SWEET COCONUT NOODLES</h3>
+                        <img src="./sources/thai sweet coconut noodles.jpeg" alt="thai sweet coconut noodles">
+                    </div>
+                    <div class="img3">
+                        <h3>VERMICEILLI KHEER</h3>
+                        <img src="./sources/vermiceili kheer.jpeg" alt="vermicelli kheer">
+                    </div>
+                    
+               </div>
+        </main>
+        <footer>
+            <!-- <img src="./sources/logo.jpeg" alt="logo"> -->
+            <ul>
+                <li>NoodleNest brings sweetness to every strand.</li>
+                <li>A bowl of sweetness,only at noodlenest.</li>
+                <li>Noodelenest brings you noodles with a comforting sweet flavour.</li>
+               
+            </ul>        
+       </footer>
+   
+</body>
+</html>

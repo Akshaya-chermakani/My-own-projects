@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Emoji Generator</title>
+    <link rel="icon" href="./sources/emoji.jpg">
+    
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <!--Heading-->
+     <h1>Random Emoji Generator</h1>
+    <!--Flex-->
+    <div class="emoji-generator">
+        <!--Image Leftside-->
+        <div class="emoji">
+            <img src="./sources/emoji.jpg" alt="emoji">
+        </div>
+        <!--Emoji Rightside-->
+        <div class="output">
+            <button onclick="generateemoji()"class="btn btn-outline-success">Generate Emoji</button>
+            <div id="output"></div>
+        </div>
+    </div>
+</body>
+<script src="./function.js"></script>
+</html>

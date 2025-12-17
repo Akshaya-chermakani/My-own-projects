@@ -1,0 +1,55 @@
+
+.details fieldset {
+    border: 2px solid #333;
+    padding: 20px;
+    border-radius: 10px;
+    background: white;
+    width: 70%;
+    margin: 0 auto;
+}
+
+.details h1 {
+    color: #2c3e50;
+    letter-spacing: 2px;
+    margin: 0;
+}
+.heading, h2 {
+    border-left: 5px solid #4CAF50;
+    padding-left: 10px;
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+.icon{
+  list-style: none;
+  padding: 0;
+}
+
+.project li {
+  background-image: url('./sources/icon.jpg');
+  background-repeat: no-repeat;
+  background-size: 18px 18px; 
+  padding-left: 28px; 
+  margin-bottom: 8px;
+}
+table{
+    margin-left:300px;
+}
+.lang ul{
+  list-style-type: none;
+  padding: 0;
+}
+
+.lang li {
+  background-image: url('./sources/lang.webp');
+  background-repeat: no-repeat;
+  background-size: 18px 18px; 
+  padding-left: 28px; 
+  margin-bottom: 8px;
+}
+body{
+    text-align: justify;
+    border: 3px solid black;
+    margin: 30px;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}

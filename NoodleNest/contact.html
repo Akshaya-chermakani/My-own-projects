@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="icon" href="./sources/logo.jpeg">
+    <style>
+    *{
+        padding:0px;
+        margin:0px;
+        }
+        .nav li{
+            list-style-type:none;
+            display:inline-block;
+            
+        }
+        .nav{
+            word-spacing: 10px;
+        }
+        .nav a{
+            text-decoration: none;
+            color: burlywood;
+        }
+        .head{
+            font-family:cursive;
+            font-style: italic;
+            font-weight: bolder;
+            color: burlywood;
+            
+        }
+        .nav a:hover{
+    
+            background-color: brown;
+            font-weight: bolder;
+        }
+        .fix{
+  
+            display: flex;
+            justify-content: space-between;
+        }
+        .bg{
+            background-image: url(./sources/BG.jpeg);
+            position:fixed;
+            width: 100%;
+            height: 100%;
+            background-size: cover;
+            background-position: center;
+            z-index: -1;
+        }
+        .contact h2{
+             text-align: center;
+           
+            padding: 30px;
+            font-family: monospace;
+           font-size:x-large;
+            white-space: nowrap;
+        }
+        mark{
+            background-color: burlywood;
+            padding: 10px;
+            border: 20%;
+        }
+        .contact p {
+            background-color: antiquewhite;
+            color: darkolivegreen;
+           border: 2px double rgb(16, 1, 1);
+           width: 100%;
+           text-align: center;
+           font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+           padding: 10px;
+           margin: 20px auto;
+           word-spacing: 10px;
+           line-height: 50px;
+           font-size: x-large;
+           font-weight:bolder ;
+        }
+        main{
+           color: rgb(234, 191, 247);
+           font-weight: bolder;
+           
+           font-size: 30px;
+            text-align: justify;
+           
+        }
+        .location, .phone, .email{
+            display: flex;              
+               
+            margin:50px 450px;
+            line-height: 1.2rem;       
+        }
+
+        img{
+            width: 30px;
+            border: 2px solid white;
+            border-radius: 50%;
+            
+        }
+       .social-links{
+            display: flex;
+            flex-direction: row-reverse;
+            margin-right: 100px;
+            gap: 20px;
+            align-items: flex-end;
+            
+            margin-bottom: 20px;
+           
+       }
+       .insta:hover{
+            transform: scale(1.5);
+       }
+       .whatsapp:hover{
+            transform: scale(1.5);
+       }
+       .fb:hover{
+            transform: scale(1.5);
+       }
+    </style>
+</head>
+<body>
+    <div class="bg">
+        <header>
+            <div class="fix">
+                    <div class="head">
+                            <h1>NOODLENEST</h1>
+                    </div>
+                    <div class="nav">
+                                <ul>
+                                    <li><a href="./index.html">HOME</a></li>
+                                    <li><a href="./about.html">ABOUT</a></li>
+                                    <li><a href="./contact.html">CONTACT</a></li>
+                                    <li><a href="./offer.html">OFFER</a></li>
+                                </ul>
+                    </div>
+            </div>
+            <div class="contact">
+                <h2><mark>CONTACT  US</mark></h2>
+                <p>Have questions or want to know more about NoodleNest?</p>
+                <p>Feel Free to reach out to us anythime!</p>
+            </div>
+        </header>
+        <main>
+            <div class="location">
+                <img src="./sources/location logo.jpg" alt="">
+                <p><strong>Location:  </strong>Chennai, Tamil Nadu, 6271000</p>
+            </div>
+            <div class="email">
+                <img src="./sources/email logo.jpg" alt="">
+                <p><strong>Email:  </strong>noodlenest@gmail.com</p>
+            </div>
+            <div class="phone">
+                <img src="./sources/phone logo.jpg" alt="">
+                <p><strong>Phone number:  </strong>9090909090</p>
+            </div>
+        </main>
+        <footer>
+            <div class="social-links">
+                <div class="insta">
+                    
+                    <a href="#"><img src="./sources/instagram logo.jpg" alt="instagram"></a>
+                </div>
+                <div class="whatsapp">
+                    
+                    <a href="#"><img src="./sources/whatsapp logo.jpg" alt="whatsapp"></a>
+                </div>
+                <div class="fb">
+                    
+                    <a href="#"><img src="./sources/facebook logo.jpg" alt="facebook"></a>
+                </div>
+            </div>
+
+        </footer>
+    </div>
+</body>
+</html>
